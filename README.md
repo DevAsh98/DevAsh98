@@ -2,7 +2,7 @@
 - 👀 I’m interested in frontend development
 - 🌱 I’m adept in react with typescript
 - 💞️ I’m looking to collaborate on frontend development
-- 📫 to reach me drop a ✉️ to ash452billa@gmail.com
+- 📫 to reach me drop a ✉️ to ash866billa@gmail.com
 - 🤝 Connect with me on  [LinkedIn](https://www.linkedin.com/in/ashique-billa-molla-194858144/)
 - 🐦 Follow me on [Twitter](https://twitter.com/dev_ash_twiter)
 
